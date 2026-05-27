@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Stopwatch App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+  <h1>⏱Stopwatch</h1>
+
+  <div class="display-section">
+    <div id="display">00:00:00.00</div>
+    <div id="date-time"></div>
+  </div>
+
+  <div class="progress-ring">
+    <svg width="220" height="220">
+      <circle class="bg" cx="110" cy="110" r="100"></circle>
+      <circle class="progress" cx="110" cy="110" r="100"></circle>
+    </svg>
+  </div>
+
+  <div class="controls">
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+    <button id="resume">Resume</button>
+    <button id="lap">Lap</button>
+    <button id="reset">Reset</button>
+
+  </div>
+
+  <div class="laps-container">
+    <h2>Lap Records</h2>
+    <ul id="laps"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
